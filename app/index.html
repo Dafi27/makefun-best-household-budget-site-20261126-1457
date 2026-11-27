@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RumahKu — Anggaran Keluarga Santoso</title>
+<meta name="description" content="RumahKu: anggaran keluarga Keluarga Santoso — pemasukan, pengeluaran, anggaran bulanan, tujuan tabungan, tagihan, dan laporan. Semua data tersimpan di perangkat Anda.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">⌂</span>
+      <span class="brand-text"><strong>RumahKu</strong><small>Anggaran Keluarga Santoso</small></span>
+    </a>
+    <nav class="mainnav" aria-label="Navigasi utama">
+      <a href="#/" data-route="">Beranda</a>
+      <a href="#/transaksi" data-route="transaksi">Transaksi</a>
+      <a href="#/anggaran" data-route="anggaran">Anggaran</a>
+      <a href="#/tujuan" data-route="tujuan">Tujuan</a>
+      <a href="#/tagihan" data-route="tagihan">Tagihan</a>
+      <a href="#/laporan" data-route="laporan">Laporan</a>
+    </nav>
+    <div class="month-picker">
+      <label for="monthSelect">Bulan</label>
+      <select id="monthSelect" aria-label="Pilih bulan"></select>
+    </div>
+  </div>
+</header>
+<main class="wrap" id="view" aria-live="polite"></main>
+<footer class="wrap site-footer">
+  <p><strong>RumahKu</strong> — dibuat untuk Keluarga Santoso, Jakarta. Semua angka tersimpan di peramban Anda (localStorage); tidak ada data yang dikirim ke mana pun.</p>
+  <p><button type="button" class="btn btn-ghost" id="resetData">Pulihkan data contoh</button>
+  <span class="foot-note">Anggaran November 2026 &middot; Pemasukan Rp22.000.000 &middot; Terakhir diperbarui 27 November 2026</span></p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
